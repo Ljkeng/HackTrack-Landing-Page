@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Competition Rules - IEEE HackTrack CTF</title>
+    <meta name="description" content="Official rules and regulations for IEEE HackTrack CTF Competition 2025. Read the guidelines before participating.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .rules-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            margin-top: 100px;
+            margin-bottom: 2rem;
+        }
+        .rules-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        .rules-header h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .rules-header .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+        }
+        .rules-section {
+            margin-bottom: 2.5rem;
+        }
+        .rules-section h2 {
+            color: #3498db;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3498db;
+        }
+        .rules-section h3 {
+            color: #2c3e50;
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            margin-top: 1.5rem;
+        }
+        .rules-list {
+            list-style: none;
+            padding: 0;
+        }
+        .rules-list li {
+            margin-bottom: 0.8rem;
+            color: #000000;
+            padding-left: 2rem;
+            position: relative;
+            line-height: 1.6;
+        }
+        .rules-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        .warning-box {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        .warning-box h4 {
+            color: #856404;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        .warning-box p {
+            color: #856404;
+            margin: 0;
+        }
+        .info-box {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        .info-box h4 {
+            color: #0c5460;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        .info-box p {
+            color: #0c5460;
+            margin: 0;
+        }
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            margin-bottom: 2rem;
+            transition: background 0.3s ease;
+        }
+        .back-button:hover {
+            background: #2980b9;
+            color: white;
+        }
+        .contact-info {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            text-align: center;
+        }
+        .contact-info h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+        .contact-info p {
+            margin: 0.5rem 0;
+            color: #7f8c8d;
+        }
+        .highlight {
+            background: #fff3cd;
+            padding: 0.2rem 0.4rem;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>IEEE HackTrack</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html#features" class="nav-link">Features</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#register" class="nav-link cta-button">Register Now</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="rules-container">
+        <a href="index.html" class="back-button">
+            <i class="fas fa-arrow-left"></i>
+            Back to Home
+        </a>
+
+        <div class="rules-header">
+            <h1>IEEE HackTrack CTF Competition Rules</h1>
+            <p class="subtitle">Official Rules and Regulations for August 9-10, 2025</p>
+        </div>
+
+        <div class="rules-section">
+            <h2><i class="fas fa-info-circle"></i> General Information</h2>
+            <ul class="rules-list">
+                <li><strong>Event Name:</strong> IEEE HackTrack CTF Competition</li>
+                <li><strong>Organizer:</strong> IEEE Computer Society Universiti Malaya Student Branch Chapter</li>
+                <li><strong>Date & Time:</strong> Saturday, August 9, 2025 (12:00 PM) - Sunday, August 10, 2025 (12:00 PM) MYT</li>
+                <li><strong>Duration:</strong> 24 hours continuous competition</li>
+                <li><strong>Format:</strong> Jeopardy-style Capture The Flag (CTF)</li>
+                <li><strong>Platform:</strong> CTFd.io hosted platform</li>
+                <li><strong>Mode:</strong> Online competition</li>
+            </ul>
+        </div>
+
+        <div class="rules-section">
+            <h2><i class="fas fa-users"></i> Eligibility & Team Formation</h2>
+            
+            <h3>Participant Eligibility</h3>
+            <ul class="rules-list">
+                <li>Open to all <span class="highlight">current Universiti Malaya students</span> (undergraduate and postgraduate)</li>
+                <li>Valid student ID must be provided during registration</li>
+                <li>Participants must be enrolled for the 2024/2025 academic session</li>
+                <li>No age restrictions apply</li>
+            </ul>
+
+            <h3>Team Requirements</h3>
+            <ul class="rules-list">
+                <li><strong>Team Size:</strong> Minimum 1 member, Maximum 5 members per team</li>
+                <li><strong>Team Captain:</strong> One member must be designated as team captain for communication</li>
+                <li><strong>Mixed Teams:</strong> Teams can include members from different faculties/programs</li>
+                <li><strong>Team Registration:</strong> All team members must register individually and be linked to the team</li>
+                <li><strong>Team Limit:</strong> Maximum 30 teams will be accepted (first-come, first-served basis)</li>
+            </ul>
+
+            <div class="warning-box">
+                <h4><i class="fas fa-exclamation-triangle"></i> Important Note</h4>
+                <p>Team composition cannot be changed after the registration deadline (August 7, 2025, 11:59 PM MYT).</p>
+            </div>
+        </div>
+
+        <div class="rules-section">
+            <h2><i class="fas fa-gamepad"></i> Competition Format & Scoring</h2>
+            
+            <h3>Challenge Categories</h3>
+            <ul class="rules-list">
+                <li><strong>Cryptography:</strong> Cipher breaking, hash cracking, encoding/decoding challenges</li>
+                <li><strong>Web Exploitation:</strong> SQL injection, XSS, authentication bypasses, web vulnerabilities</li>
+                <li><strong>Reverse Engineering:</strong> Binary analysis, decompilation, algorithm understanding</li>
+                <li><strong>Forensics:</strong> Digital investigation, file analysis, data recovery, steganography</li>
+                <li><strong>Binary Exploitation:</strong> Buffer overflows, memory corruption, exploitation techniques</li>
+                <li><strong>Miscellaneous:</strong> OSINT, social engineering, creative problem-solving challenges</li>
+            </ul>
+
+            <h3>Scoring System</h3>
+            <ul class="rules-list">
+                <li><strong>Dynamic Scoring:</strong> Points decrease as more teams solve the challenge</li>
+                <li><strong>Initial Points:</strong> Challenges start with base points (50-500 points)</li>
+                <li><strong>Minimum Points:</strong> Challenges will not drop below 25% of initial value</li>
+                <li><strong>First Blood Bonus:</strong> First team to solve gets 10% bonus points</li>
+                <li><strong>Tie-breaking:</strong> Earlier submission time wins in case of tied scores</li>
+            </ul>
+
+            <div class="info-box">
+                <h4><i class="fas fa-lightbulb"></i> Scoring Example</h4>
+                <p>A 400-point challenge solved by 1 team = 400 points. Same challenge solved by 10 teams = ~200 points. Minimum value = 100 points.</p>
+            </div>
+        </div>
+
+        <div class="rules-section">
+            <h2><i class="fas fa-gavel"></i> Competition Rules & Conduct</h2>
+
+            <h3>Allowed Activities</h3>
+            <ul class="rules-list">
+                <li><strong>AI/LLM Usage:</strong> Large Language Models (ChatGPT, Claude, etc.) are permitted for assistance</li>
+                <li><strong>Online Resources:</strong> Documentation, tutorials, and educational materials are allowed</li>
+                <li><strong>Tools & Software:</strong> Any legitimate security tools and software may be used</li>
+                <li><strong>Team Collaboration:</strong> Full collaboration within your registered team is encouraged</li>
+                <li><strong>Note-taking:</strong> Teams may document their solutions and methodologies</li>
+            </ul>
+
+            <h3>Prohibited Activities</h3>
+            <ul class="rules-list">
+                <li><strong>Flag Sharing:</strong> Sharing flags or solutions between different teams</li>
+                <li><strong>Infrastructure Attacks:</strong> Attacking the CTF platform, servers, or other teams</li>
+                <li><strong>Brute Force Attacks:</strong> Excessive automated requests that may impact platform performance</li>
+                <li><strong>Social Engineering:</strong> Attempting to gain information from organizers or other teams</li>
+                <li><strong>Multiple Accounts:</strong> Creating multiple team accounts or registrations</li>
+                <li><strong>Sabotage:</strong> Any attempt to disrupt other teams' progress</li>
+            </ul>
+
+            <div class="warning-box">
+                <h4><i class="fas fa-ban"></i> Violation Consequences</h4>
+                <p>Teams found violating rules may face point deductions, temporary suspension, or complete disqualification from the competition.</p>
+            </div>
+        </div>
+
+        <div class="rules-section">
+            <h2><i class="fas fa-trophy"></i> Prizes & Recognition</h2>
+
+            <h3>Prize Distribution</h3>
+            <ul class="rules-list">
+                <li><strong>1st Place:</strong> RM300 + Digital certificates for all team members</li>
+                <li><strong>2nd Place:</strong> RM200 + Digital certificates for all team members</li>
+                <li><strong>3rd Place:</strong> RM100 + Digital certificates for all team members</li>
+                <li><strong>Participation:</strong> Digital certificates for all participants</li>
+                <li><strong>Special Recognition:</strong> Awards for creative solutions and first blood achievements</li>
+            </ul>
+
+            <h3>Prize Conditions</h3>
+            <ul class="rules-list">
+                <li>Minimum 3 teams must participate for prizes to be awarded</li>
+                <li>Prize money will be distributed equally among team members</li>
+                <li>Winners must provide valid bank account details for prize transfer</li>
+                <li>Certificates will be issued within 2 weeks after the competition</li>
+                <li>Tax implications (if any) are the responsibility of winners</li>
+            </ul>
+        </div>
+
+        <div class="rules-section">
+            <h2><i class="fas fa-calendar-check"></i> Registration & Timeline</h2>
+
+            <h3>Important Dates</h3>
+            <ul class="rules-list">
+                <li><strong>Registration Opens:</strong> July 15, 2025</li>
+                <li><strong>Registration Deadline:</strong> August 7, 2025 (11:59 PM MYT)</li>
+                <li><strong>Team Confirmation:</strong> August 8, 2025 (6:00 PM MYT)</li>
+                <li><strong>Competition Start:</strong> August 9, 2025 (12:00 PM MYT)</li>
+                <li><strong>Competition End:</strong> August 10, 2025 (12:00 PM MYT)</li>
+                <li><strong>Results Announcement:</strong> August 10, 2025 (2:00 PM MYT)</li>
+            </ul>
+
+            <h3>Registration Process</h3>
+            <ul class="rules-list">
+                <li>Complete the online registration form with accurate information</li>
+                <li>Provide valid UM student ID and contact details</li>
+                <li>Form or join a team (team captain creates team, members join)</li>
+                <li>Confirm participation by the deadline</li>
+                <li>Receive competition platform access details via email</li>
+            </ul>
+        </div>
+
+        <div class="rules-section">
+            <h2><i class="fas fa-laptop-code"></i> Technical Requirements</h2>
+
+            <h3>Platform Access</h3>
+            <ul class="rules-list">
+                <li><strong>Internet Connection:</strong> Stable broadband connection required</li>
+                <li><strong>Web Browser:</strong> Modern browser (Chrome, Firefox, Safari, Edge)</li>
+                <li><strong>CTF Platform:</strong> Access via provided CTFd.io link</li>
+                <li><strong>Communication:</strong> Discord server for announcements and support</li>
+            </ul>
+
+            <h3>Recommended Tools</h3>
+            <ul class="rules-list">
+                <li><strong>Operating System:</strong> Linux distribution (Kali, Ubuntu) or Windows with WSL</li>
+                <li><strong>Text Editors:</strong> VS Code, Sublime Text, or similar</li>
+                <li><strong>Security Tools:</strong> Burp Suite, Wireshark, Ghidra, etc.</li>
+                <li><strong>Programming:</strong> Python, JavaScript, C/C++ environments</li>
+                <li><strong>Virtualization:</strong> VirtualBox or VMware for isolated environments</li>
+            </ul>
+        </div>
+
+        <div class="rules-section">
+            <h2><i class="fas fa-question-circle"></i> Support & Communication</h2>
+
+            <h3>During Competition</h3>
+            <ul class="rules-list">
+                <li><strong>Discord Support:</strong> Join the official Discord server for real-time help</li>
+                <li><strong>Challenge Clarifications:</strong> Use the platform's built-in support system</li>
+                <li><strong>Technical Issues:</strong> Report platform problems immediately to organizers</li>
+                <li><strong>Response Time:</strong> Support team available throughout the 24-hour period</li>
+            </ul>
+
+            <h3>Fair Play</h3>
+            <ul class="rules-list">
+                <li>Organizers reserve the right to monitor submissions and activities</li>
+                <li>Suspicious activities will be investigated and may result in disqualification</li>
+                <li>All decisions by the organizing committee are final</li>
+                <li>Participants agree to abide by IEEE Code of Ethics</li>
+            </ul>
+        </div>
+
+        <div class="contact-info">
+            <h3><i class="fas fa-envelope"></i> Contact Information</h3>
+            <p><strong>Email:</strong> ieee.cs.um@gmail.com</p>
+            <p><strong>Discord:</strong> Join our server for real-time updates</p>
+            <p><strong>Website:</strong> hacktrack.ieee-cs-um.org</p>
+            <p><strong>Emergency Contact:</strong> +60 12-345-6789 (Competition Day Only)</p>
+        </div>
+
+        <div class="warning-box">
+            <h4><i class="fas fa-info-circle"></i> Disclaimer</h4>
+            <p>By participating in IEEE HackTrack CTF, you agree to these rules and conditions. The organizing committee reserves the right to modify rules if necessary, with advance notice to all participants. This competition is for educational purposes only.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

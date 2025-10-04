@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IEEE HackTrack - Capture The Flag Competition</title>
+    <meta name="description" content="IEEE Computer Society UM presents HackTrack - A cybersecurity CTF competition for students. Test your skills in cryptography, web exploitation, and more!">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>IEEE HackTrack</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#features" class="nav-link">Features</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="rules.html" class="nav-link">Rules</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="http://127.0.0.1:4000/" class="nav-link cta-button">Register Now</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    IEEE <span class="highlight">HackTrack</span> CTF Competition
+                </h1>
+                <p class="hero-description">
+                    Join the ultimate Capture The Flag cybersecurity competition! Test your skills in cryptography,
+                    web exploitation, reverse engineering, and more. Organized by IEEE Computer Society UM.
+                </p>
+                <div class="hero-buttons">
+                    <a href="http://127.0.0.1:4000/" class="btn btn-primary">
+                        <i class="fas fa-flag"></i>
+                        Register Team
+                    </a>
+                    <a href="#challenges" class="btn btn-secondary">
+                        <i class="fas fa-info-circle"></i>
+                        Learn More
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">Aug 9-10</span>
+                        <span class="stat-label">2025</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">30</span>
+                        <span class="stat-label">Teams Max</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">RM600</span>
+                        <span class="stat-label">Prize Pool</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="dashboard-mockup">
+                    <div class="mockup-header">
+                        <div class="mockup-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="mockup-content">
+                        <div class="mockup-sidebar">
+                            <div class="sidebar-item active">Dashboard</div>
+                            <div class="sidebar-item">Events</div>
+                            <div class="sidebar-item">Teams</div>
+                            <div class="sidebar-item">Judging</div>
+                        </div>
+                        <div class="mockup-main">
+                            <div class="chart-placeholder"></div>
+                            <div class="cards-container">
+                                <div class="card-placeholder"></div>
+                                <div class="card-placeholder"></div>
+                                <div class="card-placeholder"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="challenges" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Challenge Categories</h2>
+                <p>Test your cybersecurity skills across multiple domains in our Jeopardy-style CTF</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>Cryptography</h3>
+                    <p>Decode encrypted messages, break ciphers, and solve cryptographic puzzles to find hidden flags.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Web Exploitation</h3>
+                    <p>Discover and exploit web application vulnerabilities like SQL injection, XSS, and authentication bypasses.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Reverse Engineering</h3>
+                    <p>Analyze and understand compiled programs to uncover hidden functionality and extract flags.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Forensics</h3>
+                    <p>Investigate digital evidence, analyze file systems, and recover hidden data from various sources.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Binary Exploitation</h3>
+                    <p>Exploit memory corruption vulnerabilities in compiled binaries to gain control and capture flags.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3>Miscellaneous</h3>
+                    <p>Solve creative challenges that don't fit traditional categories - from steganography to OSINT.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About IEEE Computer Society UM</h2>
+                    <p>IEEE HackTrack is organized by the IEEE Computer Society Universiti Malaya Student Branch Chapter. This competition aims to raise awareness of cybersecurity, provide hands-on learning experiences, and showcase the skills of our student community in the field of information security.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Beginner to Intermediate Levels</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Jeopardy-style CTF Format</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Live Leaderboard & Scoring</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="tech-stack">
+                        <div class="tech-item">CTFd Platform</div>
+                        <div class="tech-item">Online Event</div>
+                        <div class="tech-item">Team-based</div>
+                        <div class="tech-item">5 Members Max</div>
+                        <div class="tech-item">Dynamic Scoring</div>
+                        <div class="tech-item">UM Students</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competition Details Section -->
+    <section class="competition-details">
+        <div class="container">
+            <div class="section-header">
+                <h2>Competition Details</h2>
+                <p>Everything you need to know about IEEE HackTrack CTF</p>
+            </div>
+            <div class="details-grid">
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Event Date</h3>
+                    <p><strong>Saturday, August 9 - Sunday, August 10, 2025</strong></p>
+                    <p>24-hour online competition</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Team Formation</h3>
+                    <p><strong>Maximum 5 members per team</strong></p>
+                    <p>Open to all Universiti Malaya students</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Prizes</h3>
+                    <p><strong>1st Place: RM300 | 2nd Place: RM200 | 3rd Place: RM100</strong></p>
+                    <p>Total prize pool of RM600</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Platform</h3>
+                    <p><strong>CTFd.io</strong></p>
+                    <p>Professional CTF hosting platform</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Scoring</h3>
+                    <p><strong>Dynamic point system</strong></p>
+                    <p>Points based on difficulty and solve count</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Rules</h3>
+                    <p><strong>LLMs allowed</strong></p>
+                    <p>No flag sharing between teams</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="register" class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Test Your Cybersecurity Skills?</h2>
+                <p>Join IEEE HackTrack CTF Competition on August 9-10, 2025. Form your team and compete for RM600 in prizes!</p>
+                <div class="cta-buttons">
+                    <a href="register.html" class="btn btn-primary btn-large">
+                        <i class="fas fa-flag"></i>
+                        Register Your Team
+                    </a>
+                    <a href="rules.html" class="btn btn-outline btn-large">
+                        <i class="fas fa-gavel"></i>
+                        Competition Rules
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>IEEE HackTrack</span>
+                    </div>
+                    <p>Organized by IEEE Computer Society Universiti Malaya Student Branch Chapter. Empowering cybersecurity education.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Competition</h4>
+                    <ul>
+                        <li><a href="#challenges">Challenges</a></li>
+                        <li><a href="register.html">Registration</a></li>
+                        <li><a href="rules.html">Rules</a></li>
+                        <li><a href="#">Prizes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Event Details</h4>
+                    <ul>
+                        <li><a href="#about">About IEEE CS UM</a></li>
+                        <li><a href="#">Schedule</a></li>
+                        <li><a href="#">Platform</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">CTF Guide</a></li>
+                        <li><a href="#">Team Formation</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 IEEE Computer Society Universiti Malaya Student Branch Chapter. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
